@@ -30,7 +30,7 @@
   <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#EDEDED" stop-opacity=".15"/><stop offset=".7" stop-color="#EDEDED" stop-opacity=".6"/><stop offset="1" stop-color="#EDEDED"/></linearGradient>
 </defs>
 <rect width="1000" height="862" rx="16" fill="#050506"/>
-<text x="40" y="50" class="lbl">CAREER</text><text x="960" y="50" class="sm" text-anchor="end">01 dec 2026</text>
+<text x="40" y="50" class="lbl">CAREER</text><text x="960" y="50" class="sm" text-anchor="end">03 dec 2026</text>
 <line x1="40.0" y1="74" x2="40.0" y2="248" stroke="#101012"/>
 <text x="40.0" y="262" class="sm" style="fill:#2E2E33">2021</text>
 <line x1="171.4" y1="74" x2="171.4" y2="248" stroke="#101012"/>
@@ -45,19 +45,19 @@
 <text x="697.2" y="262" class="sm" style="fill:#2E2E33">2026</text>
 <line x1="828.6" y1="74" x2="828.6" y2="248" stroke="#101012"/>
 <text x="828.6" y="262" class="sm" style="fill:#2E2E33">2027</text>
-<rect x="784.7" y="102" width="32.8" height="3" rx="1.5" fill="#F5C842" class="bar" style="animation-delay:0.30s"/>
-<circle cx="817.5" cy="103.5" r="4" fill="#F5C842"/><circle cx="817.5" cy="103.5" r="10" fill="#F5C842" opacity=".18" class="pulse"/>
-<text x="801.5" y="94" text-anchor="end" class="job" style="animation-delay:0.30s"><tspan class="org" style="fill:#F5C842">VÉRTICE</tspan>   junior software developer · oneclick</text>
+<rect x="784.7" y="102" width="33.5" height="3" rx="1.5" fill="#F5C842" class="bar" style="animation-delay:0.30s"/>
+<circle cx="818.2" cy="103.5" r="4" fill="#F5C842"/><circle cx="818.2" cy="103.5" r="10" fill="#F5C842" opacity=".18" class="pulse"/>
+<text x="802.2" y="94" text-anchor="end" class="job" style="animation-delay:0.30s"><tspan class="org" style="fill:#F5C842">VÉRTICE</tspan>   junior software developer · oneclick</text>
 <rect x="762.4" y="134" width="22.3" height="3" rx="1.5" fill="#9A9AA0" class="bar" style="animation-delay:0.42s"/>
 <text x="784.7" y="126" text-anchor="end" class="job" style="animation-delay:0.42s"><tspan class="org" style="fill:#EDEDED">ARIKI</tspan>   it support analyst</text>
 <rect x="499.6" y="166" width="262.8" height="3" rx="1.5" fill="#9A9AA0" class="bar" style="animation-delay:0.54s"/>
 <text x="499.6" y="158" text-anchor="start" class="job" style="animation-delay:0.54s"><tspan class="org" style="fill:#EDEDED">PRODESAN</tspan>   it infrastructure + full stack dev intern</text>
-<rect x="445.3" y="198" width="372.2" height="3" rx="1.5" fill="#5C5C63" class="bar" style="animation-delay:0.66s"/>
-<line x1="823.5" y1="199.5" x2="948.8" y2="199.5" stroke="#2E2E33" stroke-dasharray="1 6" stroke-linecap="round" stroke-width="2" class="job" style="animation-delay:0.66s"/>
+<rect x="445.3" y="198" width="372.9" height="3" rx="1.5" fill="#5C5C63" class="bar" style="animation-delay:0.66s"/>
+<line x1="824.2" y1="199.5" x2="948.8" y2="199.5" stroke="#2E2E33" stroke-dasharray="1 6" stroke-linecap="round" stroke-width="2" class="job" style="animation-delay:0.66s"/>
 <text x="445.3" y="190" text-anchor="start" class="job" style="animation-delay:0.66s"><tspan class="org" style="fill:#EDEDED">UNISANTA</tspan>   b.sc. information systems</text>
 <rect x="51.2" y="230" width="371.8" height="3" rx="1.5" fill="#9A9AA0" class="bar" style="animation-delay:0.78s"/>
 <text x="51.2" y="222" text-anchor="start" class="job" style="animation-delay:0.78s"><tspan class="org" style="fill:#EDEDED">SENAC SANTOS</tspan>   technical diploma, business admin</text>
-<line x1="817.5" y1="74" x2="817.5" y2="248" stroke="#F5C842" stroke-dasharray="2 4" opacity=".45"/>
+<line x1="818.2" y1="74" x2="818.2" y2="248" stroke="#F5C842" stroke-dasharray="2 4" opacity=".45"/>
 <line x1="0" y1="292" x2="1000" y2="292" stroke="#161618"/>
 <line x1="500" y1="292" x2="500" y2="572" stroke="#161618"/>
 <text x="40" y="342" class="lbl">REPOSITORIES</text><text x="460" y="342" class="sm" text-anchor="end">34 public</text>
@@ -65,58 +65,58 @@
 <circle cx="43" cy="384" r="3" fill="#F5C842" class="pulse"/>
 <text x="56" y="388" class="cell" style="fill:#F5C842">active</text>
 <text x="132" y="388" class="cell strong">prumo</text>
-<text x="460" y="388" class="cell" text-anchor="end">today</text>
+<text x="460" y="388" class="cell" text-anchor="end">2d ago</text>
 </g>
 <g class="row" style="animation-delay:0.68s">
 <circle cx="43" cy="414" r="3" fill="#9A9AA0"/>
 <text x="56" y="418" class="cell" style="fill:#9A9AA0">stable</text>
 <text x="132" y="418" class="cell strong">toca</text>
-<text x="460" y="418" class="cell" text-anchor="end">11d ago</text>
+<text x="460" y="418" class="cell" text-anchor="end">13d ago</text>
 </g>
 <g class="row" style="animation-delay:0.76s">
 <circle cx="43" cy="444" r="3" fill="#9A9AA0"/>
 <text x="56" y="448" class="cell" style="fill:#9A9AA0">stable</text>
 <text x="132" y="448" class="cell strong">desafio02-ddm</text>
-<text x="460" y="448" class="cell" text-anchor="end">17d ago</text>
+<text x="460" y="448" class="cell" text-anchor="end">19d ago</text>
 </g>
 <g class="row" style="animation-delay:0.84s">
 <circle cx="43" cy="474" r="3" fill="#9A9AA0"/>
 <text x="56" y="478" class="cell" style="fill:#9A9AA0">stable</text>
 <text x="132" y="478" class="cell strong">MeuTreino</text>
-<text x="460" y="478" class="cell" text-anchor="end">17d ago</text>
+<text x="460" y="478" class="cell" text-anchor="end">19d ago</text>
 </g>
 <g class="row" style="animation-delay:0.92s">
 <circle cx="43" cy="504" r="3" fill="#5C5C63"/>
 <text x="56" y="508" class="cell" style="fill:#5C5C63">idle</text>
 <text x="132" y="508" class="cell strong">auth-firebase</text>
-<text x="460" y="508" class="cell" text-anchor="end">31d ago</text>
+<text x="460" y="508" class="cell" text-anchor="end">33d ago</text>
 </g>
 <g class="row" style="animation-delay:1.00s">
 <circle cx="43" cy="534" r="3" fill="#5C5C63"/>
 <text x="56" y="538" class="cell" style="fill:#5C5C63">idle</text>
 <text x="132" y="538" class="cell strong">Portfolio-main</text>
-<text x="460" y="538" class="cell" text-anchor="end">32d ago</text>
+<text x="460" y="538" class="cell" text-anchor="end">34d ago</text>
 </g>
 <text x="540" y="342" class="lbl">GABARO · SAAS ROADMAP</text><text x="960" y="342" class="sm" text-anchor="end">STATUS.md</text>
 <line x1="0" y1="572" x2="1000" y2="572" stroke="#161618"/>
 <text x="40" y="622" class="lbl">ACTIVITY · 12 MONTHS</text><text x="960" y="622" class="sm" text-anchor="end">each spike is a day with commits</text>
-<path d="M40 696L202.4 696L203.9 700.2L205.4 669.7L207.0 703.9L208.6 696L217.5 696L219.0 701.3L220.5 662.9L222.1 705.9L223.7 696L252.6 696L254.1 704.0L255.6 646.0L257.2 711.0L258.8 696L260.1 696L261.6 700.2L263.1 669.7L264.7 703.9L266.3 696L277.7 696L279.2 700.2L280.7 669.7L282.3 703.9L283.9 696L367.9 696L369.4 700.2L370.9 669.7L372.5 703.9L374.1 696L413.0 696L414.5 703.4L416.0 649.5L417.6 710.0L419.2 696L415.5 696L417.0 701.3L418.5 662.9L420.1 705.9L421.7 696L443.1 696L444.6 700.2L446.1 669.7L447.7 703.9L449.3 696L445.6 696L447.1 700.2L448.6 669.7L450.2 703.9L451.8 696L463.2 696L464.7 700.2L466.2 669.7L467.8 703.9L469.4 696L581.0 696L582.5 700.2L584.0 669.7L585.6 703.9L587.2 696L613.6 696L615.1 700.2L616.6 669.7L618.2 703.9L619.8 696L708.8 696L710.3 700.2L711.8 669.7L713.4 703.9L715.0 696L716.3 696L717.8 702.1L719.3 657.7L720.9 707.5L722.5 696L733.9 696L735.4 702.8L736.9 653.3L738.5 708.8L740.1 696L746.4 696L747.9 702.1L749.4 657.7L751.0 707.5L752.6 696L753.9 696L755.4 700.2L756.9 669.7L758.5 703.9L760.1 696L794.1 696L795.6 701.3L797.1 662.9L798.7 705.9L800.3 696L856.7 696L858.2 703.4L859.7 649.5L861.3 710.0L862.9 696L869.3 696L870.8 701.3L872.3 662.9L873.9 705.9L875.5 696L871.8 696L873.3 700.2L874.8 669.7L876.4 703.9L878.0 696L874.3 696L875.8 701.3L877.3 662.9L878.9 705.9L880.5 696L899.3 696L900.8 701.3L902.3 662.9L903.9 705.9L905.5 696L901.9 696L903.4 701.3L904.9 662.9L906.5 705.9L908.1 696L909.4 696L910.9 704.0L912.4 646.0L914.0 711.0L915.6 696L911.9 696L913.4 700.2L914.9 669.7L916.5 703.9L918.1 696L924.4 696L925.9 702.1L927.4 657.7L929.0 707.5L930.6 696L960 696" pathLength="1" class="ecg" fill="none" stroke="#fff" stroke-width="4" opacity=".08" filter="url(#soft)"/>
-<path d="M40 696L202.4 696L203.9 700.2L205.4 669.7L207.0 703.9L208.6 696L217.5 696L219.0 701.3L220.5 662.9L222.1 705.9L223.7 696L252.6 696L254.1 704.0L255.6 646.0L257.2 711.0L258.8 696L260.1 696L261.6 700.2L263.1 669.7L264.7 703.9L266.3 696L277.7 696L279.2 700.2L280.7 669.7L282.3 703.9L283.9 696L367.9 696L369.4 700.2L370.9 669.7L372.5 703.9L374.1 696L413.0 696L414.5 703.4L416.0 649.5L417.6 710.0L419.2 696L415.5 696L417.0 701.3L418.5 662.9L420.1 705.9L421.7 696L443.1 696L444.6 700.2L446.1 669.7L447.7 703.9L449.3 696L445.6 696L447.1 700.2L448.6 669.7L450.2 703.9L451.8 696L463.2 696L464.7 700.2L466.2 669.7L467.8 703.9L469.4 696L581.0 696L582.5 700.2L584.0 669.7L585.6 703.9L587.2 696L613.6 696L615.1 700.2L616.6 669.7L618.2 703.9L619.8 696L708.8 696L710.3 700.2L711.8 669.7L713.4 703.9L715.0 696L716.3 696L717.8 702.1L719.3 657.7L720.9 707.5L722.5 696L733.9 696L735.4 702.8L736.9 653.3L738.5 708.8L740.1 696L746.4 696L747.9 702.1L749.4 657.7L751.0 707.5L752.6 696L753.9 696L755.4 700.2L756.9 669.7L758.5 703.9L760.1 696L794.1 696L795.6 701.3L797.1 662.9L798.7 705.9L800.3 696L856.7 696L858.2 703.4L859.7 649.5L861.3 710.0L862.9 696L869.3 696L870.8 701.3L872.3 662.9L873.9 705.9L875.5 696L871.8 696L873.3 700.2L874.8 669.7L876.4 703.9L878.0 696L874.3 696L875.8 701.3L877.3 662.9L878.9 705.9L880.5 696L899.3 696L900.8 701.3L902.3 662.9L903.9 705.9L905.5 696L901.9 696L903.4 701.3L904.9 662.9L906.5 705.9L908.1 696L909.4 696L910.9 704.0L912.4 646.0L914.0 711.0L915.6 696L911.9 696L913.4 700.2L914.9 669.7L916.5 703.9L918.1 696L924.4 696L925.9 702.1L927.4 657.7L929.0 707.5L930.6 696L960 696" pathLength="1" class="ecg" fill="none" stroke="url(#fade)" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M40 696L202.0 696L203.5 700.2L205.0 669.7L206.6 703.9L208.2 696L217.0 696L218.5 701.3L220.0 662.9L221.6 705.9L223.2 696L252.0 696L253.5 704.0L255.0 646.0L256.6 711.0L258.2 696L259.5 696L261.0 700.2L262.5 669.7L264.1 703.9L265.7 696L277.0 696L278.5 700.2L280.0 669.7L281.6 703.9L283.2 696L367.0 696L368.5 700.2L370.0 669.7L371.6 703.9L373.2 696L412.0 696L413.5 703.4L415.0 649.5L416.6 710.0L418.2 696L414.5 696L416.0 701.3L417.5 662.9L419.1 705.9L420.7 696L442.0 696L443.5 700.2L445.0 669.7L446.6 703.9L448.2 696L444.5 696L446.0 700.2L447.5 669.7L449.1 703.9L450.7 696L462.0 696L463.5 700.2L465.0 669.7L466.6 703.9L468.2 696L579.5 696L581.0 700.2L582.5 669.7L584.1 703.9L585.7 696L612.0 696L613.5 700.2L615.0 669.7L616.6 703.9L618.2 696L707.0 696L708.5 700.2L710.0 669.7L711.6 703.9L713.2 696L714.5 696L716.0 702.1L717.5 657.7L719.1 707.5L720.7 696L732.0 696L733.5 702.8L735.0 653.3L736.6 708.8L738.2 696L744.5 696L746.0 702.1L747.5 657.7L749.1 707.5L750.7 696L752.0 696L753.5 700.2L755.0 669.7L756.6 703.9L758.2 696L792.0 696L793.5 701.3L795.0 662.9L796.6 705.9L798.2 696L854.5 696L856.0 703.4L857.5 649.5L859.1 710.0L860.7 696L867.0 696L868.5 701.3L870.0 662.9L871.6 705.9L873.2 696L869.5 696L871.0 700.2L872.5 669.7L874.1 703.9L875.7 696L872.0 696L873.5 701.3L875.0 662.9L876.6 705.9L878.2 696L897.0 696L898.5 701.3L900.0 662.9L901.6 705.9L903.2 696L899.5 696L901.0 701.3L902.5 662.9L904.1 705.9L905.7 696L907.0 696L908.5 704.0L910.0 646.0L911.6 711.0L913.2 696L909.5 696L911.0 700.2L912.5 669.7L914.1 703.9L915.7 696L922.0 696L923.5 702.1L925.0 657.7L926.6 707.5L928.2 696L960 696" pathLength="1" class="ecg" fill="none" stroke="#fff" stroke-width="4" opacity=".08" filter="url(#soft)"/>
+<path d="M40 696L202.0 696L203.5 700.2L205.0 669.7L206.6 703.9L208.2 696L217.0 696L218.5 701.3L220.0 662.9L221.6 705.9L223.2 696L252.0 696L253.5 704.0L255.0 646.0L256.6 711.0L258.2 696L259.5 696L261.0 700.2L262.5 669.7L264.1 703.9L265.7 696L277.0 696L278.5 700.2L280.0 669.7L281.6 703.9L283.2 696L367.0 696L368.5 700.2L370.0 669.7L371.6 703.9L373.2 696L412.0 696L413.5 703.4L415.0 649.5L416.6 710.0L418.2 696L414.5 696L416.0 701.3L417.5 662.9L419.1 705.9L420.7 696L442.0 696L443.5 700.2L445.0 669.7L446.6 703.9L448.2 696L444.5 696L446.0 700.2L447.5 669.7L449.1 703.9L450.7 696L462.0 696L463.5 700.2L465.0 669.7L466.6 703.9L468.2 696L579.5 696L581.0 700.2L582.5 669.7L584.1 703.9L585.7 696L612.0 696L613.5 700.2L615.0 669.7L616.6 703.9L618.2 696L707.0 696L708.5 700.2L710.0 669.7L711.6 703.9L713.2 696L714.5 696L716.0 702.1L717.5 657.7L719.1 707.5L720.7 696L732.0 696L733.5 702.8L735.0 653.3L736.6 708.8L738.2 696L744.5 696L746.0 702.1L747.5 657.7L749.1 707.5L750.7 696L752.0 696L753.5 700.2L755.0 669.7L756.6 703.9L758.2 696L792.0 696L793.5 701.3L795.0 662.9L796.6 705.9L798.2 696L854.5 696L856.0 703.4L857.5 649.5L859.1 710.0L860.7 696L867.0 696L868.5 701.3L870.0 662.9L871.6 705.9L873.2 696L869.5 696L871.0 700.2L872.5 669.7L874.1 703.9L875.7 696L872.0 696L873.5 701.3L875.0 662.9L876.6 705.9L878.2 696L897.0 696L898.5 701.3L900.0 662.9L901.6 705.9L903.2 696L899.5 696L901.0 701.3L902.5 662.9L904.1 705.9L905.7 696L907.0 696L908.5 704.0L910.0 646.0L911.6 711.0L913.2 696L909.5 696L911.0 700.2L912.5 669.7L914.1 703.9L915.7 696L922.0 696L923.5 702.1L925.0 657.7L926.6 707.5L928.2 696L960 696" pathLength="1" class="ecg" fill="none" stroke="url(#fade)" stroke-width="1.3" stroke-linejoin="round"/>
 <circle r="3" fill="#F5C842" class="scan" filter="url(#glow)"/>
-<style>.scan{offset-path:path("M40 696L202.4 696L203.9 700.2L205.4 669.7L207.0 703.9L208.6 696L217.5 696L219.0 701.3L220.5 662.9L222.1 705.9L223.7 696L252.6 696L254.1 704.0L255.6 646.0L257.2 711.0L258.8 696L260.1 696L261.6 700.2L263.1 669.7L264.7 703.9L266.3 696L277.7 696L279.2 700.2L280.7 669.7L282.3 703.9L283.9 696L367.9 696L369.4 700.2L370.9 669.7L372.5 703.9L374.1 696L413.0 696L414.5 703.4L416.0 649.5L417.6 710.0L419.2 696L415.5 696L417.0 701.3L418.5 662.9L420.1 705.9L421.7 696L443.1 696L444.6 700.2L446.1 669.7L447.7 703.9L449.3 696L445.6 696L447.1 700.2L448.6 669.7L450.2 703.9L451.8 696L463.2 696L464.7 700.2L466.2 669.7L467.8 703.9L469.4 696L581.0 696L582.5 700.2L584.0 669.7L585.6 703.9L587.2 696L613.6 696L615.1 700.2L616.6 669.7L618.2 703.9L619.8 696L708.8 696L710.3 700.2L711.8 669.7L713.4 703.9L715.0 696L716.3 696L717.8 702.1L719.3 657.7L720.9 707.5L722.5 696L733.9 696L735.4 702.8L736.9 653.3L738.5 708.8L740.1 696L746.4 696L747.9 702.1L749.4 657.7L751.0 707.5L752.6 696L753.9 696L755.4 700.2L756.9 669.7L758.5 703.9L760.1 696L794.1 696L795.6 701.3L797.1 662.9L798.7 705.9L800.3 696L856.7 696L858.2 703.4L859.7 649.5L861.3 710.0L862.9 696L869.3 696L870.8 701.3L872.3 662.9L873.9 705.9L875.5 696L871.8 696L873.3 700.2L874.8 669.7L876.4 703.9L878.0 696L874.3 696L875.8 701.3L877.3 662.9L878.9 705.9L880.5 696L899.3 696L900.8 701.3L902.3 662.9L903.9 705.9L905.5 696L901.9 696L903.4 701.3L904.9 662.9L906.5 705.9L908.1 696L909.4 696L910.9 704.0L912.4 646.0L914.0 711.0L915.6 696L911.9 696L913.4 700.2L914.9 669.7L916.5 703.9L918.1 696L924.4 696L925.9 702.1L927.4 657.7L929.0 707.5L930.6 696L960 696");offset-rotate:0deg;opacity:0;animation:scan 8s linear 3.6s infinite}</style>
+<style>.scan{offset-path:path("M40 696L202.0 696L203.5 700.2L205.0 669.7L206.6 703.9L208.2 696L217.0 696L218.5 701.3L220.0 662.9L221.6 705.9L223.2 696L252.0 696L253.5 704.0L255.0 646.0L256.6 711.0L258.2 696L259.5 696L261.0 700.2L262.5 669.7L264.1 703.9L265.7 696L277.0 696L278.5 700.2L280.0 669.7L281.6 703.9L283.2 696L367.0 696L368.5 700.2L370.0 669.7L371.6 703.9L373.2 696L412.0 696L413.5 703.4L415.0 649.5L416.6 710.0L418.2 696L414.5 696L416.0 701.3L417.5 662.9L419.1 705.9L420.7 696L442.0 696L443.5 700.2L445.0 669.7L446.6 703.9L448.2 696L444.5 696L446.0 700.2L447.5 669.7L449.1 703.9L450.7 696L462.0 696L463.5 700.2L465.0 669.7L466.6 703.9L468.2 696L579.5 696L581.0 700.2L582.5 669.7L584.1 703.9L585.7 696L612.0 696L613.5 700.2L615.0 669.7L616.6 703.9L618.2 696L707.0 696L708.5 700.2L710.0 669.7L711.6 703.9L713.2 696L714.5 696L716.0 702.1L717.5 657.7L719.1 707.5L720.7 696L732.0 696L733.5 702.8L735.0 653.3L736.6 708.8L738.2 696L744.5 696L746.0 702.1L747.5 657.7L749.1 707.5L750.7 696L752.0 696L753.5 700.2L755.0 669.7L756.6 703.9L758.2 696L792.0 696L793.5 701.3L795.0 662.9L796.6 705.9L798.2 696L854.5 696L856.0 703.4L857.5 649.5L859.1 710.0L860.7 696L867.0 696L868.5 701.3L870.0 662.9L871.6 705.9L873.2 696L869.5 696L871.0 700.2L872.5 669.7L874.1 703.9L875.7 696L872.0 696L873.5 701.3L875.0 662.9L876.6 705.9L878.2 696L897.0 696L898.5 701.3L900.0 662.9L901.6 705.9L903.2 696L899.5 696L901.0 701.3L902.5 662.9L904.1 705.9L905.7 696L907.0 696L908.5 704.0L910.0 646.0L911.6 711.0L913.2 696L909.5 696L911.0 700.2L912.5 669.7L914.1 703.9L915.7 696L922.0 696L923.5 702.1L925.0 657.7L926.6 707.5L928.2 696L960 696");offset-rotate:0deg;opacity:0;animation:scan 8s linear 3.6s infinite}</style>
 <text x="42.5" y="726" class="sm" style="fill:#2E2E33">dec</text>
-<text x="120.2" y="726" class="sm" style="fill:#2E2E33">jan</text>
-<text x="197.9" y="726" class="sm" style="fill:#2E2E33">feb</text>
-<text x="268.1" y="726" class="sm" style="fill:#2E2E33">mar</text>
-<text x="345.8" y="726" class="sm" style="fill:#2E2E33">apr</text>
-<text x="421.0" y="726" class="sm" style="fill:#2E2E33">may</text>
-<text x="498.7" y="726" class="sm" style="fill:#2E2E33">jun</text>
-<text x="574.0" y="726" class="sm" style="fill:#2E2E33">jul</text>
-<text x="651.7" y="726" class="sm" style="fill:#2E2E33">aug</text>
-<text x="729.4" y="726" class="sm" style="fill:#2E2E33">sep</text>
-<text x="804.6" y="726" class="sm" style="fill:#2E2E33">oct</text>
-<text x="882.3" y="726" class="sm" style="fill:#2E2E33">nov</text>
-<text x="957.5" y="726" class="sm" style="fill:#2E2E33">dec</text>
+<text x="120.0" y="726" class="sm" style="fill:#2E2E33">jan</text>
+<text x="197.5" y="726" class="sm" style="fill:#2E2E33">feb</text>
+<text x="267.5" y="726" class="sm" style="fill:#2E2E33">mar</text>
+<text x="345.0" y="726" class="sm" style="fill:#2E2E33">apr</text>
+<text x="420.0" y="726" class="sm" style="fill:#2E2E33">may</text>
+<text x="497.5" y="726" class="sm" style="fill:#2E2E33">jun</text>
+<text x="572.5" y="726" class="sm" style="fill:#2E2E33">jul</text>
+<text x="650.0" y="726" class="sm" style="fill:#2E2E33">aug</text>
+<text x="727.5" y="726" class="sm" style="fill:#2E2E33">sep</text>
+<text x="802.5" y="726" class="sm" style="fill:#2E2E33">oct</text>
+<text x="880.0" y="726" class="sm" style="fill:#2E2E33">nov</text>
+<text x="955.0" y="726" class="sm" style="fill:#2E2E33">dec</text>
 <line x1="0" y1="742" x2="1000" y2="742" stroke="#161618"/>
 <text x="40" y="792" class="lbl">STACK ACROSS PUBLIC REPOS</text><text x="960" y="792" class="sm" text-anchor="end">by bytes of code</text>
 <rect x="40.0" y="810" width="180.7" height="4" fill="#EDEDED" class="bar" style="animation-delay:1.20s"/>
